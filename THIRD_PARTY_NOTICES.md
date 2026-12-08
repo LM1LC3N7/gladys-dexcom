@@ -48,3 +48,5 @@ in `/data`, state budget, transport badges, never a smaller device, the
 "once per crossing" and "once per threshold" triggers), the HTTP transport
 and the test helpers follow this integration of the same author, under the
 Apache License 2.0 of this repository.
+
+Dexcom and its logo are trademarks of Dexcom, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Dexcom, Inc..

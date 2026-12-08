@@ -251,6 +251,7 @@ pending, f: forced, l: locked }` under a salted digest of the region and
   - (M5) the review tests run around midnight UTC in Lisbon and Helsinki;
   - (M6) docs aligned; (M7) `npm audit fix` (brace-expansion, dev only);
     (M8) milestone 2 completed above.
+- 2026-12-08 — Logo: forbidden; https://www.dexcom.com/en-us/trademark-and-copyright-policy: the Dexcom Logos may only be used with express, prior, written authorization (uses for products that interface with Dexcom's need written permission); holder 'Dexcom, Inc.' read there and in the footer.
 
 ## Next patch
 

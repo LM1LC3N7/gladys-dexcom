@@ -222,3 +222,5 @@ Gladys (Google Home, Alexa, MCP…).
   24 heures.
 - Jamais testée avec un vrai compte ou capteur : voir TODO.md dans le
   dépôt.
+
+Dexcom et son logo sont des marques de Dexcom, Inc.. Cette intégration est non officielle, sans lien avec Dexcom, Inc. ni approuvée par Dexcom, Inc..

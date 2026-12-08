@@ -203,3 +203,5 @@ and the assistants and AI connected to Gladys (Google Home, Alexa, MCP...).
   hours.
 - Never tested with a real account or sensor: see TODO.md in the
   repository.
+
+Dexcom and its logo are trademarks of Dexcom, Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Dexcom, Inc..
